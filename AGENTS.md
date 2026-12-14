@@ -1,0 +1,1 @@
+| `vulnerability-analysis` | `skills/vulnerability-analysis/SKILL.md` | Quando o usuário pedir análise de vulnerabilidades, revisão de segurança em código/configuração ou avaliação de risco/severidade de cenários. |
